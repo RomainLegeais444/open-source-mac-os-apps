@@ -673,6 +673,25 @@
     },
     {
       "categories" : [
+        "utilities",
+        "video",
+        "audio",
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/RomainLegeais444/all-converter/main/docs/icone.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/RomainLegeais444/all-converter",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/RomainLegeais444/all-converter/main/docs/capture.png"
+      ],
+      "short_description" : "Convert and compress video, audio, images, PDF, documents, slides, spreadsheets and archives offline, with video compression to a target size in MB.",
+      "title" : "All Converter"
+    },
+    {
+      "categories" : [
         "chat",
         "development",
         "ai"
